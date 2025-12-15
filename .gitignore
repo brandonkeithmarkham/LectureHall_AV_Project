@@ -1,0 +1,19 @@
+# Build artifacts
+/build
+/bin
+/obj
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
